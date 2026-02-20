@@ -1,0 +1,382 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Startup Landing Page</title>
+    <!-- Bootstrap 5 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-..." crossorigin="anonymous">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="work.css" rel="stylesheet">
+
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">YourLogo</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+        <li class="nav-item"><a class="nav-link" href="#pricing">Pricing</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+      <button class="btn btn-outline-primary me-2" type="button" data-bs-toggle="modal" data-bs-target="#signinModal">Sign In</button>
+      <button class="btn btn-                                               primary me-2" type="button" data-bs-toggle="modal" data-bs-target="#signupModal">Sign Up</button>
+      <!-- optional dark mode toggle -->
+      <button id="darkModeToggle" class="btn btn-outline-secondary" type="button"><i class="bi bi-moon"></i></button>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero d-flex align-items-center text-white">
+  <div class="container-fluid">
+    <div class="row align-items-center">
+      <!-- text column -->
+      <div class="col-md-6 text-center text-md-start px-5">
+        <h1 class="display-3 fw-bold mb-3">Build the Future with Us</h1>
+        <p class="lead mb-4">A clean SaaS template for modern startups. Launch your product with confidence.</p>
+        <a href="#" class="btn btn-primary btn-lg me-2">Get Started</a>
+        <a href="#" class="btn btn-outline-light btn-lg">Learn More</a>
+      </div>
+      <!-- graph column fills full viewport height -->
+      <div class="col-md-6 graph-col d-none d-md-block">
+        <canvas id="heroGraph" class="position-absolute top-0 start-0 w-100 h-100"></canvas>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Features Section -->
+<section id="features" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-5">Features</h2>
+    <div class="row g-4">
+      <!-- Feature card 1 -->
+      <div class="col-md-4">
+        <div class="card feature-card h-100 p-4 rounded-4 shadow-sm text-center">
+          <i class="bi bi-speedometer2 display-4 text-primary"></i>
+          <h5 class="mt-3">Fast Performance</h5>
+          <p class="text-muted">Optimized for speed so you can focus on what matters.</p>
+        </div>
+      </div>
+      <!-- Feature card 2 -->
+      <div class="col-md-4">
+        <div class="card feature-card h-100 p-4 rounded-4 shadow-sm text-center">
+          <i class="bi bi-shield-lock display-4 text-primary"></i>
+          <h5 class="mt-3">Secure</h5>
+          <p class="text-muted">Built with security best practices from day one.</p>
+        </div>
+      </div>
+      <!-- Feature card 3 -->
+      <div class="col-md-4">
+        <div class="card feature-card h-100 p-4 rounded-4 shadow-sm text-center">
+          <i class="bi bi-phone display-4 text-primary"></i>
+          <h5 class="mt-3">Mobile-ready</h5>
+          <p class="text-muted">Responsive design that works on all devices.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="py-5 bg-light">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-6">
+        <img src="https://via.placeholder.com/500" alt="About image" class="img-fluid rounded-4 shadow-sm">
+      </div>
+      <div class="col-lg-6 mt-4 mt-lg-0">
+        <h2>About Our Product</h2>
+        <p>Our solution solves common problems and helps teams work smarter.</p>
+        <ul class="list-unstyled">
+          <li><i class="bi bi-check-circle-fill text-primary me-2"></i>Intuitive interface</li>
+          <li><i class="bi bi-check-circle-fill text-primary me-2"></i>Collaborative tools</li>
+          <li><i class="bi bi-check-circle-fill text-primary me-2"></i>24/7 Support</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Pricing Section -->
+<section id="pricing" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-5">Pricing</h2>
+    <div class="row g-4">
+      <!-- Card 1 -->
+      <div class="col-md-4">
+        <div class="card rounded-4 shadow-sm h-100">
+          <div class="card-body p-5 text-center">
+            <h5 class="card-title">Basic</h5>
+            <h6 class="card-price my-3">$9<span class="text-muted">/mo</span></h6>
+            <p class="card-text">Essential features to get started.</p>
+            <a href="#" class="btn btn-outline-primary">Choose Plan</a>
+          </div>
+        </div>
+      </div>
+      <!-- Card 2 popular -->
+      <div class="col-md-4">
+        <div class="card rounded-4 shadow-lg h-100 border-primary">
+          <div class="card-body p-5 text-center">
+            <h5 class="card-title">Pro <span class="badge bg-primary">Popular</span></h5>
+            <h6 class="card-price my-3">$29<span class="text-muted">/mo</span></h6>
+            <p class="card-text">Advanced features for growing teams.</p>
+            <a href="#" class="btn btn-primary">Choose Plan</a>
+          </div>
+        </div>
+      </div>
+      <!-- Card 3 -->
+      <div class="col-md-4">
+        <div class="card rounded-4 shadow-sm h-100">
+          <div class="card-body p-5 text-center">
+            <h5 class="card-title">Enterprise</h5>
+            <h6 class="card-price my-3">Custom</h6>
+            <p class="card-text">Tailored solutions for large organizations.</p>
+            <a href="#" class="btn btn-outline-primary">Contact Us</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials Section -->
+<section id="testimonials" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-5">What Our Customers Say</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card rounded-4 shadow-sm p-4 text-center">
+          <img src="https://via.placeholder.com/100" class="rounded-circle mx-auto" alt="Avatar">
+          <h5 class="mt-3">Jane Doe</h5>
+          <p class="text-muted">CEO, Company A</p>
+          <p>"This product changed our workflow for the better!"</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card rounded-4 shadow-sm p-4 text-center">
+          <img src="https://via.placeholder.com/100" class="rounded-circle mx-auto" alt="Avatar">
+          <h5 class="mt-3">John Smith</h5>
+          <p class="text-muted">CTO, Company B</p>
+          <p>"Reliable and easy to use - highly recommend."</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card rounded-4 shadow-sm p-4 text-center">
+          <img src="https://via.placeholder.com/100" class="rounded-circle mx-auto" alt="Avatar">
+          <h5 class="mt-3">Alice Lee</h5>
+          <p class="text-muted">Product Manager, Company C</p>
+          <p>"Our team productivity soared after adopting this."</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Get in Touch</h2>
+    <div class="row justify-content-center">
+      <div class="col-lg-6">
+        <form>
+          <div class="mb-3">
+            <label for="contactName" class="form-label">Name</label>
+            <input type="text" class="form-control" id="contactName" placeholder="Your Name">
+          </div>
+          <div class="mb-3">
+            <label for="contactEmail" class="form-label">Email</label>
+            <input type="email" class="form-control" id="contactEmail" placeholder="name@example.com">
+          </div>
+          <div class="mb-3">
+            <label for="contactMessage" class="form-label">Message</label>
+            <textarea class="form-control" id="contactMessage" rows="4" placeholder="How can we help?">
+            </textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </div>
+    <div class="text-center mt-5">
+      <p><i class="bi bi-geo-alt"></i> 123 Startup Ave, Tech City</p>
+      <p><i class="bi bi-envelope"></i> support@yourcompany.com</p>
+      <p><i class="bi bi-phone"></i> +1 234 567 890</p>
+    </div>
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section class="py-5 text-center" style="background-color: #4a90e2; color: white;">
+  <div class="container">
+    <h2 class="mb-4">Ready to get started?</h2>
+    <a href="#" class="btn btn-light btn-lg">Start Your Free Trial</a>
+  </div>
+</section>
+
+
+<!-- Sign In Modal -->
+<div class="modal fade" id="signinModal" tabindex="-1" aria-labelledby="signinModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content rounded-4 shadow">
+      <div class="modal-header">
+        <h5 class="modal-title" id="signinModalLabel">Sign In</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <form>
+          <div class="mb-3">
+            <label for="signinEmail" class="form-label">Email address</label>
+            <input type="email" class="form-control" id="signinEmail" placeholder="name@example.com">
+          </div>
+          <div class="mb-3">
+            <label for="signinPassword" class="form-label">Password</label>
+            <input type="password" class="form-control" id="signinPassword" placeholder="Password">
+          </div>
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary">Sign In</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Sign Up Modal -->
+<div class="modal fade" id="signupModal" tabindex="-1" aria-labelledby="signupModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content rounded-4 shadow">
+      <div class="modal-header">
+        <h5 class="modal-title" id="signupModalLabel">Create an Account</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <form>
+          <div class="mb-3">
+            <label for="signupEmail" class="form-label">Email address</label>
+            <input type="email" class="form-control" id="signupEmail" placeholder="name@example.com">
+          </div>
+          <div class="mb-3">
+            <label for="signupPassword" class="form-label">Password</label>
+            <input type="password" class="form-control" id="signupPassword" placeholder="Password">
+          </div>
+          <div class="mb-3 form-check">
+            <input type="checkbox" class="form-check-input" id="agreeCheck">
+            <label class="form-check-label" for="agreeCheck">I agree to the terms and conditions</label>
+          </div>
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary">Sign Up</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="py-5 bg-dark text-white">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-3">
+        <h5>Company</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-white text-decoration-none">About</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Careers</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Blog</a></li>
+        </ul>
+      </div>
+      <div class="col-md-3">
+        <h5>Support</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-white text-decoration-none">Help Center</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Contact Us</a></li>
+          <li><a href="#" class="text-white text-decoration-none">FAQs</a></li>
+        </ul>
+      </div>
+      <div class="col-md-3">
+        <h5>Legal</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-white text-decoration-none">Privacy Policy</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Terms of Service</a></li>
+        </ul>
+      </div>
+      <div class="col-md-3">
+        <h5>Follow Us</h5>
+        <a href="#" class="text-white me-2"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="text-white me-2"><i class="bi bi-twitter"></i></a>
+        <a href="#" class="text-white me-2"><i class="bi bi-instagram"></i></a>
+        <a href="#" class="text-white"><i class="bi bi-linkedin"></i></a>
+      </div>
+    </div>
+    <div class="text-center mt-4">
+      &copy; 2026 YourCompany. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-..." crossorigin="anonymous"></script>
+<!-- Chart.js -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+// optional dark mode toggle script
+const toggle = document.getElementById('darkModeToggle');
+toggle.addEventListener('click', () => {
+  document.body.classList.toggle('dark-mode');
+  const icon = toggle.querySelector('i');
+  if (document.body.classList.contains('dark-mode')) {
+    icon.classList.remove('bi-moon');
+    icon.classList.add('bi-sun');
+  } else {
+    icon.classList.remove('bi-sun');
+    icon.classList.add('bi-moon');
+  }
+});
+
+// initialize overlay chart with customized styling
+const ctx = document.getElementById('heroGraph').getContext('2d');
+// create gradient for fill (top to bottom)
+const gradient = ctx.createLinearGradient(0, 0, 0, ctx.canvas.height);
+gradient.addColorStop(0, 'rgba(74,144,226,0.6)');
+gradient.addColorStop(1, 'rgba(144,19,254,0.2)');
+
+new Chart(ctx, {
+  type: 'bar',
+  data: {
+    labels: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun'],
+    datasets: [{
+      label: 'Users',
+      data: [120, 190, 300, 500, 700, 900],
+      backgroundColor: gradient,
+      borderColor: 'rgba(255,255,255,0.9)',
+      borderWidth: 1,
+      barPercentage: 0.6,
+      categoryPercentage: 0.7
+    }]
+  },
+  options: {
+    responsive: true,
+    maintainAspectRatio: false,
+    plugins: {
+      legend: { display: false }
+    },
+    scales: {
+      x: { display: false },
+      y: { display: false }
+    }
+  }
+});
+</script>
+</body>
+</html>
